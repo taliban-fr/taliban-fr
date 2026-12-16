@@ -6,13 +6,11 @@ I'm a Full-Stack & Android Software Developer and a 4th year BBIT student based 
 
 🌱 I'm Currently;<br>
 - 🤝 Collaborating on: Web development & open-source projects.<br>
-- 🤝 Exploring and learning: Advanced backend systems, FastAPI deployment, and automated testing,Advanced React, and software engineering best practices.<br>
+- 🤝 Exploring and learning: Advanced backend systems,Advanced react,automated testing,and software engineering best practices.<br>
 - 💬 Ask me about: Python, JavaScript, React, HTML/CSS, and Android (Java).<br>
 - ⚡ Fun fact: I enjoy turning everyday ideas into practical digital solutions.<br><br>
 
-My goal is to confidently<br>
-• Build end-to-end mobile apps connected to REST APIs.<br>
-• Refine full-stack architecture across Android and web platforms.
+My goal is to confidently build end-to-end web and mobile apps connected to REST APIs and refine full-stack architecture across Android and web platforms.
 
 🛠️ Tech Stack & Tools i use
 
