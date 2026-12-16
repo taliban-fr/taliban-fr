@@ -4,7 +4,7 @@ Hi there, I'm Mike Kioko 👋
 
 I'm a Full-Stack & Android Software Developer based in Kenya, focused on building practical web and mobile applications with clean architecture and responsive interfaces.
 
-🌱 I'm Currently; <br><br>
+🌱 I'm Currently;<br>
 - 🤝 Collaborating on: Web development & open-source projects.<br><br>
 - 🤝 Exploring and learning: Advanced backend systems, FastAPI deployment, and automated testing,Advanced React, and software engineering best practices.<br><br>
 - 💬 Ask me about: Python, JavaScript, React, HTML/CSS, and Android (Java).<br><br>
