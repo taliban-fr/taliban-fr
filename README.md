@@ -1,5 +1,31 @@
 # 💫 About Me:
-🔭 I'm currently working on full-stack web development projects.<br><br>👯 I'm looking to collaborate on web development and open-source projects.<br><br>🤝 I'm looking for help with advanced backend development, deployment of Fastapi apps, writing automated tests and software engineering.<br><br>🌱 I'm currently learning Python, FastAPI, JavaScript, Advanced React<br><br>💬 Ask me about HTML, CSS, JavaScript, Python, and web development.<br><br>⚡ Fun fact: I enjoy turning ideas into practical digital solutions!
+
+Hi there, I'm Mike Kioko 👋
+
+I'm a Full-Stack & Android Software Developer based in Kenya, focused on building practical web and mobile applications with clean architecture and responsive interfaces.
+
+🌱 I'm Currently-
+• 👯 Collaborating on: Web development & open-source projects.
+• 🤝 Exploring and learning: Advanced backend systems, FastAPI deployment, and automated testing,django,FastAPI, Advanced React, and software engineering best practices
+• 💬 Ask me about: Python, JavaScript, React, HTML/CSS, and Android (Java)
+
+• ⚡ Fun fact: I enjoy turning everyday ideas into practical digital solutions
+
+My goal is to confidently;
+• Build end-to-end mobile apps connected to REST APIs
+• Refine full-stack architecture across Android and web platforms.
+
+🛠️ Tech Stack & Tools i use
+
+• Backend & (Web)Frontend: Python, FastAPI, Django, JavaScript, React, HTML5, CSS3, Bootstrap
+• Mobile Development: Java, Android Studio, XML Layouts
+• Databases & DevOps: PostgreSQL, SQLite, Docker, Git, GitHub
+
+🚀Some of my Featured Projects
+
+• Mobile-Application-Development — Android applications built in Java & XML covering multi-activity Intent navigation, dynamic UI layouts, and data validation (HelloWorldApp, MinMaxApp, DeKUTStudentPortal).
+• CampusEats — A full-stack campus food ordering and delivery web application built with Python and React.
+• portfolio — Personal developer portfolio showcasing web and software projects.
 
 
 ## 🌐 Socials:
