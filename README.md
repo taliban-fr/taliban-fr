@@ -4,29 +4,29 @@ Hi there, I'm Mike Kioko 👋
 
 I'm a Full-Stack & Android Software Developer based in Kenya, focused on building practical web and mobile applications with clean architecture and responsive interfaces.
 
-🌱 I'm Currently-
+🌱 I'm Currently; <br><br>
  Collaborating on: Web development & open-source projects.<br><br>
 • 🤝 Exploring and learning: Advanced backend systems, FastAPI deployment, and automated testing,django,FastAPI, Advanced React, and software engineering best practices.<br><br>
 • 💬 Ask me about: Python, JavaScript, React, HTML/CSS, and Android (Java).<br><br>
 
 • ⚡ Fun fact: I enjoy turning everyday ideas into practical digital solutions.<br><br>
 
-My goal is to confidently;
+My goal is to confidently <br><br>
 • Build end-to-end mobile apps connected to REST APIs
 • Refine full-stack architecture across Android and web platforms.
 
 🛠️ Tech Stack & Tools i use
 
-• Backend & (Web)Frontend: Python, FastAPI, Django, JavaScript, React, HTML5, CSS3, Bootstrap
-• Mobile Development: Java, Android Studio, XML Layouts
-• Databases & DevOps: PostgreSQL, SQLite, Docker, Git, GitHub
+• Backend & (Web)Frontend: Python, FastAPI, Django, JavaScript, React, HTML5, CSS3, Bootstrap.<br><br>
+• Mobile Development: Java, Android Studio, XML Layouts.<br><br>
+• Databases & DevOps: PostgreSQL, SQLite, Docker, Git, GitHub.<br><br>
 
 🚀Some of my Featured Projects
 
-• Mobile-Application-Development — Android applications built in Java & XML covering multi-activity Intent navigation, dynamic UI layouts, and data validation (HelloWorldApp, MinMaxApp, DeKUTStudentPortal).
-• CampusEats — A full-stack campus food ordering and delivery web application built with Python and React.
+• Mobile-Application-Development — Android applications built in Java & XML covering multi-activity Intent navigation, dynamic UI layouts, and data validation (HelloWorldApp, MinMaxApp, DeKUTStudentPortal).<br><br>
+• CampusEats — A full-stack campus food ordering and delivery web application built with Python and React..<br><br>
 • portfolio — Personal developer portfolio showcasing web and software projects.
-
+.<br><br>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.nowyouknowmik3_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nowyouknowmik3-fs) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/talibanfr) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kmikekioko1@gmail.com) 
